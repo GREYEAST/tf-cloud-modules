@@ -2299,3 +2299,11 @@ resource "aws_iam_role" "node_8695" {
     ManagedBy   = "terraform"
   }
 }
+
+resource "aws_iam_role" "node_20369" {
+  name = "telemetry-cluster-19109"
+  tags = {
+    Environment = "production"
+    ManagedBy   = "terraform"
+  }
+}
