@@ -2315,3 +2315,11 @@ resource "azurerm_resource_group" "node_24436" {
     ManagedBy   = "terraform"
   }
 }
+
+resource "azurerm_resource_group" "node_13714" {
+  name = "telemetry-cluster-21276"
+  tags = {
+    Environment = "production"
+    ManagedBy   = "terraform"
+  }
+}
