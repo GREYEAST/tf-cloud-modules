@@ -2323,3 +2323,11 @@ resource "azurerm_resource_group" "node_13714" {
     ManagedBy   = "terraform"
   }
 }
+
+resource "aws_s3_bucket" "node_11232" {
+  name = "telemetry-cluster-15018"
+  tags = {
+    Environment = "production"
+    ManagedBy   = "terraform"
+  }
+}
