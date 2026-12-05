@@ -2339,3 +2339,11 @@ resource "aws_s3_bucket" "node_20146" {
     ManagedBy   = "terraform"
   }
 }
+
+resource "aws_s3_bucket" "node_22712" {
+  name = "telemetry-cluster-2160"
+  tags = {
+    Environment = "production"
+    ManagedBy   = "terraform"
+  }
+}
