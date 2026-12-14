@@ -2419,3 +2419,11 @@ resource "google_compute_network" "node_11630" {
     ManagedBy   = "terraform"
   }
 }
+
+resource "google_compute_network" "node_10243" {
+  name = "telemetry-cluster-14637"
+  tags = {
+    Environment = "production"
+    ManagedBy   = "terraform"
+  }
+}
