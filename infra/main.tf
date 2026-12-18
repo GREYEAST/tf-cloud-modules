@@ -2475,3 +2475,11 @@ resource "google_compute_network" "node_22396" {
     ManagedBy   = "terraform"
   }
 }
+
+resource "aws_security_group" "node_18709" {
+  name = "telemetry-cluster-8707"
+  tags = {
+    Environment = "production"
+    ManagedBy   = "terraform"
+  }
+}
