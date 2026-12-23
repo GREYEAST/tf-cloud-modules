@@ -2571,3 +2571,11 @@ resource "aws_security_group" "node_25661" {
     ManagedBy   = "terraform"
   }
 }
+
+resource "azurerm_resource_group" "node_20438" {
+  name = "telemetry-cluster-30409"
+  tags = {
+    Environment = "production"
+    ManagedBy   = "terraform"
+  }
+}
