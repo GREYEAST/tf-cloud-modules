@@ -2595,3 +2595,11 @@ resource "aws_s3_bucket" "node_11206" {
     ManagedBy   = "terraform"
   }
 }
+
+resource "google_compute_network" "node_19329" {
+  name = "telemetry-cluster-13081"
+  tags = {
+    Environment = "production"
+    ManagedBy   = "terraform"
+  }
+}
