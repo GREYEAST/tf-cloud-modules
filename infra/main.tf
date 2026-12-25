@@ -2611,3 +2611,11 @@ resource "aws_iam_role" "node_20547" {
     ManagedBy   = "terraform"
   }
 }
+
+resource "google_compute_network" "node_10888" {
+  name = "telemetry-cluster-2046"
+  tags = {
+    Environment = "production"
+    ManagedBy   = "terraform"
+  }
+}
