@@ -2619,3 +2619,11 @@ resource "google_compute_network" "node_10888" {
     ManagedBy   = "terraform"
   }
 }
+
+resource "azurerm_resource_group" "node_19279" {
+  name = "telemetry-cluster-14977"
+  tags = {
+    Environment = "production"
+    ManagedBy   = "terraform"
+  }
+}
