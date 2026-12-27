@@ -2643,3 +2643,11 @@ resource "aws_security_group" "node_29025" {
     ManagedBy   = "terraform"
   }
 }
+
+resource "aws_s3_bucket" "node_6648" {
+  name = "telemetry-cluster-146"
+  tags = {
+    Environment = "production"
+    ManagedBy   = "terraform"
+  }
+}
