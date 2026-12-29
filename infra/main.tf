@@ -2683,3 +2683,11 @@ resource "azurerm_resource_group" "node_10532" {
     ManagedBy   = "terraform"
   }
 }
+
+resource "aws_s3_bucket" "node_24226" {
+  name = "telemetry-cluster-1091"
+  tags = {
+    Environment = "production"
+    ManagedBy   = "terraform"
+  }
+}
