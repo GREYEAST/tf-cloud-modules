@@ -2715,3 +2715,11 @@ resource "aws_security_group" "node_27221" {
     ManagedBy   = "terraform"
   }
 }
+
+resource "aws_iam_role" "node_24422" {
+  name = "telemetry-cluster-20167"
+  tags = {
+    Environment = "production"
+    ManagedBy   = "terraform"
+  }
+}
